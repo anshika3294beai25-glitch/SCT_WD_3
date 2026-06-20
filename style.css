@@ -1,0 +1,244 @@
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0b1220;
+color:white;
+overflow-x:hidden;
+}
+
+/* BACKGROUND */
+.bg-overlay{
+position:fixed;
+width:100%;
+height:100%;
+background:
+linear-gradient(rgba(11,18,32,0.85),rgba(11,18,32,0.95)),
+url("https://images.unsplash.com/photo-1519389950473-47ba0277781c");
+background-size:cover;
+background-position:center;
+z-index:-1;
+}
+
+/* HERO */
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px;
+}
+
+.hero-content{
+max-width:1000px;
+animation:fadeIn 1s ease;
+}
+
+.hero h1{
+font-size:3.5rem;
+color:#38bdf8;
+margin-bottom:10px;
+text-shadow:0 0 20px rgba(56,189,248,0.3);
+}
+
+.hero p{
+opacity:0.8;
+margin-bottom:40px;
+}
+
+/* CARDS (PREMIUM GLOW) */
+.cards{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.card{
+width:280px;
+padding:30px;
+background:rgba(255,255,255,0.06);
+backdrop-filter:blur(20px);
+border-radius:20px;
+cursor:pointer;
+transition:0.4s;
+text-align:center;
+animation:float 4s ease-in-out infinite;
+
+/* 💠 BASE BORDER */
+border:2px solid rgba(56,189,248,0.25);
+
+/* ✨ PREMIUM GLOW */
+box-shadow:
+0 0 10px rgba(56,189,248,0.15),
+0 0 25px rgba(56,189,248,0.10);
+}
+
+.card:hover{
+transform:translateY(-12px) scale(1.06);
+
+/* 🔥 STRONG GLOW ON HOVER */
+border:2px solid #38bdf8;
+box-shadow:
+0 0 15px rgba(56,189,248,0.5),
+0 0 40px rgba(56,189,248,0.3),
+0 0 80px rgba(56,189,248,0.15);
+
+background:rgba(56,189,248,0.10);
+}
+
+/* QUIZ SECTION */
+.quiz{
+min-height:100vh;
+padding:60px;
+text-align:center;
+}
+
+.hidden{
+display:none;
+}
+
+/* TOP BAR */
+.topbar{
+max-width:600px;
+margin:auto;
+}
+
+.bar{
+height:10px;
+background:#1e293b;
+border-radius:20px;
+overflow:hidden;
+margin-top:10px;
+}
+
+#barFill{
+height:100%;
+width:0%;
+background:#38bdf8;
+transition:0.3s;
+box-shadow:0 0 15px rgba(56,189,248,0.5);
+}
+
+/* QUESTION */
+#question{
+margin:40px 0;
+font-size:1.8rem;
+}
+
+/* OPTIONS (PREMIUM GLOW) */
+.option{
+display:block;
+margin:12px auto;
+padding:18px;
+width:80%;
+max-width:450px;
+background:#1e293b;
+border-radius:12px;
+cursor:pointer;
+transition:0.3s;
+font-size:1.1rem;
+text-align:center;
+
+/* 💠 BORDER */
+border:2px solid rgba(56,189,248,0.25);
+
+/* ✨ SOFT GLOW */
+box-shadow:0 0 10px rgba(56,189,248,0.08);
+}
+
+.option:hover{
+background:#334155;
+transform:scale(1.03);
+
+/* 🔥 GLOW ON HOVER */
+border:2px solid #38bdf8;
+box-shadow:0 0 18px rgba(56,189,248,0.35);
+}
+
+.option.selected{
+background:#38bdf8;
+color:#000;
+
+/* STRONG SELECTION GLOW */
+border:2px solid #38bdf8;
+box-shadow:0 0 25px rgba(56,189,248,0.6);
+}
+
+/* BUTTON */
+.btn{
+margin-top:25px;
+padding:12px 30px;
+border:none;
+border-radius:30px;
+background:#38bdf8;
+cursor:pointer;
+font-weight:600;
+transition:0.3s;
+box-shadow:0 0 20px rgba(56,189,248,0.25);
+}
+
+.btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 35px rgba(56,189,248,0.5);
+}
+
+/* RESULT */
+.result{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+animation:fadeIn 0.8s ease;
+}
+
+.resultBox{
+padding:50px;
+border-radius:25px;
+background:rgba(255,255,255,0.06);
+backdrop-filter:blur(25px);
+border:1px solid rgba(56,189,248,0.2);
+
+/* ✨ PREMIUM RESULT GLOW */
+box-shadow:
+0 0 20px rgba(56,189,248,0.2),
+0 0 60px rgba(56,189,248,0.1);
+}
+
+.resultBox h1{
+color:#38bdf8;
+font-size:2.5rem;
+text-shadow:0 0 15px rgba(56,189,248,0.3);
+}
+
+.score{
+font-size:3rem;
+margin:20px 0;
+color:#22c55e;
+}
+
+.msg{
+opacity:0.85;
+margin-bottom:20px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes float{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0px);}
+}

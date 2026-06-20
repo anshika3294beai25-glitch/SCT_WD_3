@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SkillCraft Quiz Hub</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg-overlay"></div>
+
+<!-- HERO -->
+<section id="homeScreen" class="hero">
+
+    <div class="hero-content">
+
+        <h1>SkillCraft Quiz Hub</h1>
+        <p>Test your knowledge in a fun and interactive way</p>
+
+        <div class="cards">
+
+            <div class="card" onclick="startQuiz('kids')">
+                <h2>🧸 Kids Quiz</h2>
+                <p>Fun & Easy Learning</p>
+            </div>
+
+            <div class="card" onclick="startQuiz('general')">
+                <h2>🌍 General Knowledge</h2>
+                <p>Everyday Awareness</p>
+            </div>
+
+            <div class="card" onclick="startQuiz('tech')">
+                <h2>💻 Tech Quiz</h2>
+                <p>Programming & IT</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- QUIZ -->
+<section id="quizScreen" class="quiz hidden">
+
+    <div class="topbar">
+        <span id="progressText"></span>
+        <div class="bar">
+            <div id="barFill"></div>
+        </div>
+    </div>
+
+    <h2 id="question"></h2>
+
+    <div id="options" class="options"></div>
+
+    <button onclick="nextQuestion()" class="btn">Next</button>
+
+</section>
+
+<!-- RESULT -->
+<section id="resultScreen" class="result hidden"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
